@@ -1,0 +1,297 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación Vitalia — ODS 3</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div id="deck" class="w-full min-h-[720px] flex flex-col justify-between bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant rounded-xl overflow-hidden">
+
+    <!-- Slide Top Bar -->
+    <div class="px-gutter-xl py-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">ecg_heart</span>
+        <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Vitalia</span>
+        <span class="font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">· ODS 3 Salud y Bienestar</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs flex-wrap" role="tablist" aria-label="Diapositivas">
+        <button type="button" onclick="goToSlide(0)" class="slide-tab px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change" data-slide="0">1. Portada</button>
+        <button type="button" onclick="goToSlide(1)" class="slide-tab px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change" data-slide="1">2. ODS 3</button>
+        <button type="button" onclick="goToSlide(2)" class="slide-tab px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change" data-slide="2">3. Problemática</button>
+        <button type="button" onclick="goToSlide(3)" class="slide-tab px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change" data-slide="3">4. Solución</button>
+        <button type="button" onclick="goToSlide(4)" class="slide-tab px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change" data-slide="4">5. Actividades</button>
+        <button type="button" onclick="goToSlide(5)" class="slide-tab px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change" data-slide="5">6. Impacto</button>
+      </div>
+    </div>
+
+    <!-- Slides Viewport -->
+    <div class="flex-1 p-gutter-xl flex items-center">
+
+      <!-- Slide 1: Portada -->
+      <section class="slide w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center" data-index="0">
+        <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">health_and_safety</span>
+            <span data-design-text-token="label-sm">ODS 3 · Salud y Bienestar</span>
+          </span>
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+            Bienestar preventivo y salud integral al alcance de cada persona
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Plataforma digital y acción comunitaria para prevenir epidemias, acompañar tratamientos y cuidar la salud física y mental de forma accesible.
+          </p>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkUqyZFfjcZ1YwB_BHbj2zgDKzYlo6OrYGar-OzcORymTJElMTTuFT3ZvYet1vZnafT8l7Qw_ocN_8SUMXg0rYOPsfsHzv6PnrPa-WmhWRBSh-oVuZaVAE6jSwoltrC4uhFBQ1yIpnwSZ0OCdS6ip8YPSTZayu3I7Jk2Dsi6AAULBFgJYGaLKPTfN1daYUl5qHc5wafNLBNU99I45fGPlByy60FEaylTHyB_TaYcWP7aW_Gocpo78HZQ" alt="Persona usando la aplicación Vitalia en un ambiente luminoso" class="w-full aspect-[4/3] object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 2: Explicación del ODS 3 -->
+      <section class="slide hidden w-full flex-col gap-gutter-xl" data-index="1">
+        <div class="max-w-3xl flex flex-col gap-gutter-sm">
+          <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary" data-design-text-token="mono-md">Agenda 2030 · ONU</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+            ¿Qué es el ODS 3 y por qué es fundamental?
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Busca garantizar una vida sana y promover el bienestar para todos en todas las edades. Sin salud física ni mental no es posible sostener la educación, el trabajo ni el desarrollo comunitario.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-headline-md text-light-primary dark:text-dark-primary" aria-hidden="true">vaccines</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Meta 3.3</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Control de epidemias</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Erradicar el sida, la tuberculosis, la malaria y las enfermedades tropicales desatendidas.
+            </p>
+          </article>
+
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-headline-md text-light-primary dark:text-dark-primary" aria-hidden="true">psychology</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Meta 3.4</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Salud mental</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Promover el bienestar emocional y prevenir riesgos asociados al estrés crónico.
+            </p>
+          </article>
+
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-headline-md text-light-primary dark:text-dark-primary" aria-hidden="true">medical_services</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Meta 3.8</span>
+            </div>
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Acceso equitativo</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Acercar orientación preventiva y redes de apoyo sin barreras de distancia.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Slide 3: Problemática de erradicar epidemias -->
+      <section class="slide hidden w-full flex-col gap-gutter-xl" data-index="2">
+        <div class="max-w-3xl flex flex-col gap-gutter-sm">
+          <span class="font-mono text-mono-md text-light-tertiary dark:text-dark-tertiary">Problemática · Meta 3.3</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Por qué persisten epidemias prevenibles en nuestras comunidades
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            El sida, la tuberculosis, la malaria y las enfermedades tropicales desatendidas son prevenibles y tratables, pero cuatro barreras frenan su erradicación:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm text-light-tertiary dark:text-dark-tertiary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Diagnóstico tardío</h3>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Falta de acceso a pruebas rápidas oportunas y desconocimiento de síntomas iniciales.
+            </p>
+          </article>
+
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm text-light-tertiary dark:text-dark-tertiary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">route</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Barreras de acceso</h3>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Dificultad en zonas vulnerables para llegar a centros médicos y sostener tratamientos completos.
+            </p>
+          </article>
+
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm text-light-tertiary dark:text-dark-tertiary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility_off</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Estigma social</h3>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              El miedo al rechazo y la desinformación retrasan la consulta temprana en VIH y tuberculosis.
+            </p>
+          </article>
+
+          <article class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="flex items-center gap-gutter-sm text-light-tertiary dark:text-dark-tertiary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">water_drop</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Factores ambientales</h3>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Aguas estancadas y saneamiento limitado facilitan mosquitos transmisores de malaria y dengue.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Slide 4: Solución Tecnológica (Vitalia) -->
+      <section class="slide hidden w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center" data-index="3">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary">Solución tecnológica · Vitalia</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Tres pilares digitales para el cuidado preventivo
+          </h2>
+          <div class="flex flex-col gap-gutter-md">
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">1. Triaje preventivo sin estigma</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Evaluación rápida de síntomas y guía confidencial hacia pruebas rápidas cercanas.</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">2. Control de terapia y hábitos</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Recordatorios de medicación, descanso y bienestar emocional para evitar abandonos.</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">3. Teleorientación 24/7</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Conexión directa con personal de salud y redes de apoyo comunitario.</p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_Xnz5upfc_yX2Sh71oE4Je8WcbgZKgHPyPpiATL6ZIIG2d7Cl1SCuSRvIhicyRpgJ1NeOgilIB4SehWPoK56fRoVvox4K91iaKCqUUfPmThf-2OW2-ct7CYMz8HEb-9Ao8sPw2ZYcvAlcJL3lEAixmOojS5ODQU2SAJLDOIwS8RQpdmoyeI2Pt8gOKvhO6OdBPHitcjtIyqRhWqVeRx6p0RuIcSBATf_XZRbj7hl-MUbvuRyvXSFe8nCn" alt="Prototipo web y móvil de Vitalia" class="w-full aspect-video object-cover">
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5: Actividades Comunitarias -->
+      <section class="slide hidden w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center" data-index="4">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary">Actividades en campo</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Acciones junto a colegios y barrios
+          </h2>
+          <div class="rounded-xl overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJPdFvycN4nsulwslGkUrYSWgGz3GHbAScRW7ShpNeiJB5ehdCeEJCToGn7AMHx1opUvWvIKZErUKNsH7OSKYY8jcxDB0pj3zfgBkBKFSBy9QfmfNNFW0TTqVgp0k8ihyy8fCzcrhSdFNZ0VzpIAkIGw3BEx0C5HTP0A90r3t8yUGPQwmqouaZnDpzMuWgqdMCJ8mfov7giMy_gQvK_tLAkC-OswM5WeIEFgrNbj4ew5jHGG2T5Q1fkH6idQ" alt="Jornada comunitaria de bienestar al aire libre" class="w-full aspect-video object-cover">
+          </div>
+        </div>
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">biotech</span>
+            <h3 class="font-title text-title-md">Jornadas de tamizaje</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Puntos móviles con pruebas rápidas confidenciales y asesoría médica.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">school</span>
+            <h3 class="font-title text-title-md">Talleres educativos</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Sesiones prácticas sobre prevención, transmisión y señales de alerta.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">cleaning_services</span>
+            <h3 class="font-title text-title-md">Control ambiental</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Brigadas vecinales para eliminar criaderos contra malaria y dengue.</p>
+          </div>
+          <div class="p-gutter-lg rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">notifications_active</span>
+            <h3 class="font-title text-title-md">Seguimiento digital</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Alertas de medicación y acompañamiento continuo en la app.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 6: Impacto Social y Cierre -->
+      <section class="slide hidden w-full flex-col gap-gutter-xl" data-index="5">
+        <div class="max-w-3xl flex flex-col gap-gutter-sm">
+          <span class="font-mono text-mono-md text-light-primary dark:text-dark-primary">Impacto social esperado</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Salud preventiva medible para toda la comunidad
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-mono text-headline-lg-mobile text-light-primary dark:text-dark-primary tabular-nums">+42%</span>
+            <h3 class="font-title text-title-md">Detección temprana</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Pruebas realizadas antes de presentar cuadros graves.</p>
+          </article>
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-mono text-headline-lg-mobile text-light-primary dark:text-dark-primary tabular-nums">89%</span>
+            <h3 class="font-title text-title-md">Adherencia médica</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Tratamientos completados con recordatorios digitales.</p>
+          </article>
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-mono text-headline-lg-mobile text-light-primary dark:text-dark-primary tabular-nums">1,450</span>
+            <h3 class="font-title text-title-md">Personas orientadas</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Alcance en talleres, jornadas y teleorientación.</p>
+          </article>
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-mono text-headline-lg-mobile text-light-primary dark:text-dark-primary tabular-nums">-35%</span>
+            <h3 class="font-title text-title-md">Focos de riesgo</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Reducción de criaderos tras brigadas vecinales.</p>
+          </article>
+        </div>
+
+        <div class="p-gutter-lg rounded-lg bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="font-title text-title-md">Vitalia · Tecnología humana y acción comunitaria para cumplir el ODS 3.</p>
+            <p class="font-mono text-body-sm tabular-nums">Contacto directo: 0969230846</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="tel:+593969230846" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span>Llamar</span>
+            </a>
+            <a href="https://wa.me/593969230846" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Slide Controls Footer -->
+    <div class="px-gutter-xl py-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+      <span id="slide-counter" class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Diapositiva 1 de 6</span>
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" id="prev-btn" onclick="prevSlide()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:opacity-90">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Anterior</span>
+        </button>
+        <button type="button" id="next-btn" onclick="nextSlide()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md hover:opacity-90">
+          <span>Siguiente</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  
+
+
+  <script src="app.js"></script>
+</body></html>
